@@ -1,0 +1,41 @@
+@font-face {
+    font-family: "HARD ROCK";
+    src: url("../fonts/HARD_ROCK.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "rocknroll";
+    src: url("../fonts/rocknroll_typo_crazy.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "TheDark";
+    src: url("../fonts/TheDark.ttf") format("truetype");
+}
+
+nav {
+    font-family: "TheDark";
+    font-size: 1.5em;
+}
+
+body {
+    background:linear-gradient(135deg,black 0%, black 25%,red 25%, red 50%, black 50%, black 75%, red 75%, red 100%);
+    height:100vh;
+   
+}
+.fontRock {
+    font-family: "rocknroll";
+    color: white;
+}
+.fontTheDark {
+    font-family: "TheDark";
+    color: white;
+}
+.fontHardRock {
+    font-family: "HARD ROCK";
+    color: white;
+}
+
+figure img {
+    height: 300px !important; ;
+}
